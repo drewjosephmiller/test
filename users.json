@@ -1,0 +1,26 @@
+[
+    {
+        "email": "client@gmail.com",
+        "salt": "85864b130c2f506c212a745ef0902a1a",
+        "hashedPassword": "a76d302791cdb7197fb5ff5be0bd667f33c3606636e81882ff7e27adff0c9ad33028b2564dedd5fe7dcb72b495bace43e9c4a10a4ec475f5451db9aa61c3400d",
+        "role": "user"
+    },
+    {
+        "email": "admin@gmail.com",
+        "salt": "b1bd3a50d44eeee248a7df9760b58cb7",
+        "hashedPassword": "4e63ffd9f8d5eecb6b8cfeb6e97a37fe936170f5820e6bc89a298d45417e5512264bc443c199d91dd6ef2181b96e3244eb1024b424750e996d3ea6bd0b8d8acd",
+        "role": "admin"
+    },
+    {
+        "email": "drewjosephmiller@gmail.com",
+        "salt": "34d2bfd6cef18837fa56f197440cf2d2",
+        "hashedPassword": "14e72ca2dfb26d2836f18e06d43cbabf9ff718f4b0e22b78e97eff1b371a87ac0ddf54cb1bdd65b5268fe634f03478a6512aacf2d85bb8ed60f12811b68c3e99",
+        "role": "user"
+    },
+    {
+        "email": "d.miller577@mybvc.ca",
+        "salt": "be9557ec678c5b96522b3db56b9562a6",
+        "hashedPassword": "71a55ea7b676d29bc62c261d4f16eb7b303a9d5b08b7e00775d522a23b88c51f94aabbe5df24d151adb82e961e9567c58f53f86ec074fb1b1fffd557f7fb7d0b",
+        "role": "user"
+    }
+]
